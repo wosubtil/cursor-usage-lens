@@ -1,0 +1,3 @@
+{"timestamp":"2026-08-06T11:57:52.378Z","event":"beforeSubmitPrompt","conversationId":"conversation-1","generationId":"request-1","model":"default","repository":"example","repositoryRoot":"/fixtures/example"}
+{"timestamp":"2026-08-06T11:59:50.938Z","event":"afterAgentResponse","conversationId":"conversation-1","generationId":"request-1","model":"default","repository":"example","repositoryRoot":"/fixtures/example"}
+{"timestamp":"2026-08-06T12:01:03.569Z","event":"beforeSubmitPrompt","conversationId":"conversation-1","generationId":"request-2","model":"default","repository":"example","repositoryRoot":"/fixtures/example"}

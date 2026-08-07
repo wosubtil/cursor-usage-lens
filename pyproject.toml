@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cursor-usage-lens"
+version = "0.2.0"
+description = "Local-first attribution of Cursor IDE usage to projects, workspaces, and repositories."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "cursor-usage-lens contributors"}]
+dependencies = []
+
+[project.scripts]
+cursor-usage = "cursor_usage_lens.cli:main"
+cursor-usage-lens = "cursor_usage_lens.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cursor_usage_lens = ["assets/*.mjs"]
